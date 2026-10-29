@@ -1,6 +1,8 @@
 name = "hormuz-leaderboard"
 main = "src/index.js"
 compatibility_date = "2026-10-01"
+workers_dev = true
+preview_urls = false
 
 [vars]
 ALLOWED_ORIGINS = "https://glennhurley.com,https://www.glennhurley.com"
@@ -8,4 +10,4 @@ ALLOWED_ORIGINS = "https://glennhurley.com,https://www.glennhurley.com"
 [[d1_databases]]
 binding = "DB"
 database_name = "hormuz-leaderboard"
-database_id = "REPLACE_AFTER_wrangler_d1_create"
+database_id = "1887581d-d53a-4e8b-abb9-157c14be3f9c"

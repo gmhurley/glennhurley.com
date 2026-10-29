@@ -592,7 +592,7 @@
 const canvas = document.getElementById('c');
 let   ctx    = canvas.getContext('2d');   // swapped briefly to draw how-to-play icons
 // Bump on every change so it's obvious on a phone whether a fresh copy loaded.
-const VERSION = 'v2.1';
+const VERSION = 'v2.2';
 const LW = 400, LH = 720;
 const MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Courier New', monospace";
 
@@ -2597,7 +2597,7 @@ function saveLB(entry) {
 
 // Global board lives in a Cloudflare Worker (see /leaderboard in the repo).
 // Leave LB_API empty to run with the per-browser board only.
-const LB_API = '';
+const LB_API = 'https://hormuz-leaderboard.glenn-hurley.workers.dev';
 
 const lbState = { view: 'global', global: null, you: null, local: [], localYou: null, run: 0 };
 

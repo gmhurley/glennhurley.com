@@ -3,6 +3,13 @@
 Cloudflare Worker + D1 (SQLite) backing the "GLOBAL TOP 10" tab in
 `docs/hormuz/`. Not part of the published site; GitHub Pages only serves `docs/`.
 
+Live at **https://hormuz-leaderboard.glenn-hurley.workers.dev** (account
+"Glenn.hurley@gmail.com's Account", D1 database `hormuz-leaderboard`).
+
+Every wrangler command needs a Cloudflare API token in `CLOUDFLARE_API_TOKEN`
+(template "Edit Cloudflare Workers" + Account → D1 → Edit). Create one when
+needed and delete it afterwards; nothing running depends on it.
+
 ## API
 
 - `GET  /scores` → `{ top: [{ id, name, flag, nm, damage, created_at }] }`
