@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cars | Glenn Hurley</title>
+  <meta name="description" content="Glenn Hurley learning to work on cars at night at Forsyth Tech, and filming it as @glennlearnscars." />
+  <link rel="canonical" href="https://glennhurley.com/cars" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    .games {
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .game-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid #e1e8ed;
+      border-radius: 8px;
+      text-decoration: none;
+      color: inherit;
+      background: #fff;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .game-card:hover {
+      border-color: #1da1f2;
+      box-shadow: 0 1px 6px rgba(29,161,242,0.12);
+    }
+    .game-card-title {
+      font-weight: 600;
+      font-size: 1rem;
+      color: #1da1f2;
+    }
+    .game-card-desc {
+      font-size: 0.88rem;
+      color: #657786;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="intro">
+      <h1>Cars</h1>
+      <p class="tagline">Learning to work on cars, one mistake at a time.</p>
+    </div>
+
+    <p>
+      I'm learning to work on cars at night over at
+      <a href="https://www.forsythtech.edu/program_tracks/automotive-systems-technology/">Forsyth Tech</a>,
+      and filming some of what I work on as <strong>@glennlearnscars</strong>.
+    </p>
+
+    <div class="games">
+      <a class="game-card" href="https://youtu.be/_t5446PZXI0">
+        <span class="game-card-title">Turning a Cheap OBD2 Scanner Into a Live Dashboard (with Claude)</span>
+        <p class="game-card-desc">The first video. A cheap Bluetooth OBD2 dongle, a laptop, and a live dashboard built with AI.</p>
+      </a>
+      <a class="game-card" href="https://www.youtube.com/@GlennLearnsCars">
+        <span class="game-card-title">YouTube</span>
+        <p class="game-card-desc">@GlennLearnsCars</p>
+      </a>
+      <a class="game-card" href="https://www.tiktok.com/@glennlearnscars">
+        <span class="game-card-title">TikTok</span>
+        <p class="game-card-desc">@glennlearnscars</p>
+      </a>
+      <a class="game-card" href="https://www.instagram.com/glennlearnscars/">
+        <span class="game-card-title">Instagram</span>
+        <p class="game-card-desc">@glennlearnscars</p>
+      </a>
+    </div>
+
+    <p class="log-note" style="margin-top:2rem;">
+      &larr; <a href="/">glennhurley.com</a>
+    </p>
+
+    <footer>&copy; <span id="year"></span> Glenn Hurley</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script data-goatcounter="https://shroomslice.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
